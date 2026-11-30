@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-11-30",
+    "articles": [
+      {
+        "title": "How Danone\u2019s new CMO will integrate media with recommendation-led model",
+        "link": "https://www.marketingdive.com/news/how-danones-new-cmo-will-integrate-media-with-recommendation-led-model/875618/",
+        "source": "Marketing Dive - Latest News",
+        "published": "2026-11-30T14:00:00",
+        "summary": "Danone has named Patricia Oliva, a longtime company insider, as its new Chief Marketing Officer, with her appointment taking effect in November. In her new role, Oliva is focused on reshaping how the food giant approaches marketing to keep pace with two major shifts in the industry: the growing influence of content creators and the rise of large language models shaping how consumers discover and evaluate products. Her strategy centers on integrating traditional media investment with a recommendation-led model, meaning Danone's marketing approach will increasingly prioritize being surfaced and endorsed through trusted voices and AI-driven recommendation systems rather than relying solely on conventional advertising channels. This shift reflects a broader recognition that consumer purchasing decisions are increasingly influenced by creator content and AI tools that summarize or recommend products, rather than brand messaging alone. As CMO, Oliva is tasked with translating this understanding into concrete changes across Danone's marketing operations, positioning the company to remain competitive as search and discovery behaviors continue to evolve away from traditional platforms.",
+        "li_summary": "Danone's newly appointed CMO Patricia Oliva, a company veteran who took the role in November, is restructuring the food giant's marketing strategy to merge media investment with a recommendation-led approach suited to creators and LLMs."
+      },
+      {
+        "title": "TikTok celebrates gamers at awards event",
+        "link": "https://www.socialmediatoday.com/news/tiktok-celebrates-gamers-at-awards-event/875829/",
+        "source": "Social Media Today - Latest News",
+        "published": "2026-11-29T23:23:16",
+        "summary": "TikTok has secured rights to livestream The Game Awards this December, hosting the ceremony's live broadcast directly within",
+        "li_summary": "TikTok will exclusively livestream The Game Awards this December from the Peacock Theater in Los Angeles, giving the platform's global audience real-time access to gaming's top honors, trailers, and celebrity appearances for the first time."
+      },
+      {
+        "title": "YouTube enables simultaneous queries in Ask Studio",
+        "link": "https://www.socialmediatoday.com/news/youtube-enables-simultaneous-queries-in-ask-studio/875828/",
+        "source": "Social Media Today - Latest News",
+        "published": "2026-11-29T23:17:50",
+        "summary": "YouTube has updated its Ask Studio AI chatbot, a tool built into YouTube Studio that helps creators with tasks like video optimization and channel analytics, so users no longer have to wait for one response before starting another request. Previously, creators submitting a question or task to the assistant had to wait for the AI to complete its current process before entering a new prompt, which slowed down workflows for channel managers juggling multiple questions at once. With this change, users can now queue up additional queries while Ask Studio is still working on an earlier one, effectively allowing several tasks to process in parallel rather than one at a time. The update is aimed at making the assistant more efficient for creators managing day-to-day channel operations, such as checking performance metrics, getting content suggestions, or troubleshooting issues, without forcing them to pause and wait between each interaction, ultimately speeding up how quickly creators can get answers and move through their workflow.",
+        "li_summary": "YouTube's Ask Studio AI assistant now lets creators submit a new query before the previous one finishes processing, enabling multiple tasks to run simultaneously instead of waiting in sequence."
+      },
+      {
+        "title": "X expands access to video creation features",
+        "link": "https://www.socialmediatoday.com/news/x-expands-access-to-video-creation-features/875824/",
+        "source": "Social Media Today - Latest News",
+        "published": "2026-11-29T02:19:34",
+        "summary": "X has broadened availability of several video creation tools across its platform, giving more users access to features previously limited to select accounts. The update includes an improved vertical video editor designed to make formatting and adjusting clips for mobile viewing simpler and more precise. X also introduced side-scrolling carousels, allowing creators to present multiple images or videos in a single swipeable post rather than separate uploads. Another addition lets users clip portions of existing videos and attach their own commentary before resharing, turning reaction-style content into a built-in feature rather than something done through third-party edits. Livestream functionality also received upgrades, with creators gaining more granular controls over how their broadcasts are managed and presented in real time. Together, these changes signal X's continued push to compete with platforms like TikTok and Instagram by making native video tools more robust and accessible, aiming to keep creators producing and editing content directly within the app instead of relying on external editing software before posting.",
+        "li_summary": "X has widened access to a set of video tools, including upgraded vertical video editing, side-scrolling carousel posts, commentary-based clipping, and expanded livestream management controls for creators."
+      }
+    ],
+    "posted": true
+  },
+  {
     "date": "2026-11-27",
     "articles": []
   },
@@ -113,52 +151,6 @@
         "published": "2026-11-23T21:10:29",
         "summary": "Pinterest has announced a new advertising partnership with Microsoft Ads that will see Pinterest ad inventory extended across Microsoft's broader network of partner platforms. Under the integration, brands and advertisers using Microsoft Ads will gain access to Pinterest placements as part of their campaign buys, effectively widening the distribution of Pinterest ads beyond the platform's own app and website. The move positions Pinterest to capture additional ad spend by plugging into Microsoft's existing advertiser relationships and programmatic infrastructure, rather than requiring marketers to manage a separate, standalone Pinterest ad buy. For marketers, this means Pinterest's visually driven, intent-rich ad formats could now surface across a wider set of third-party sites and apps connected through Microsoft's partner ecosystem, potentially increasing reach and scale for campaigns already built around Microsoft Ads tools. The partnership reflects a broader industry trend of social and visual-discovery platforms seeking distribution partnerships with major ad tech players to compete more effectively for budgets against dominant players like Google and Meta.",
         "li_summary": "Pinterest partnered with Microsoft Ads to extend Pinterest ad placements across Microsoft's network of partner platforms, broadening programmatic reach for advertisers beyond Pinterest's own app and site."
-      }
-    ],
-    "posted": true
-  },
-  {
-    "date": "2026-11-23",
-    "articles": [
-      {
-        "title": "X adds new video thumbnail and caption options",
-        "link": "https://www.socialmediatoday.com/news/x-adds-new-video-thumbnail-and-caption-options/875428/",
-        "source": "Social Media Today - Latest News",
-        "published": "2026-11-22T22:22:13",
-        "summary": "X has introduced additional video tools, giving users more control over thumbnail selection and caption options when uploading video content to the platform. The update is part of X's broader strategy to enhance its video features and make the upload process more appealing to creators and everyday users alike. By allowing users to customize how their videos appear before playback and manage captions more effectively, X aims to improve the overall presentation and accessibility of video posts. This move reflects the platform's continued investment in video as a content format, as it competes with other social platforms that have heavily prioritized video engagement. While specific technical details of the rollout remain limited, the update signals X's intent to close feature gaps with competitors and encourage more users to shift from text-based posts to video content, potentially increasing time spent on the platform and diversifying the types of content shared by its user base.",
-        "li_summary": "X rolled out new video thumbnail customization and caption controls for uploads, part of its ongoing push to make video posting more appealing and boost content creation on the platform."
-      },
-      {
-        "title": "Reddit\u2019s holiday goals guide offers helpful ad checklist",
-        "link": "https://www.socialmediatoday.com/news/reddits-holiday-goals-guide-offers-helpful-ad-checklist/875427/",
-        "source": "Social Media Today - Latest News",
-        "published": "2026-11-22T22:17:14",
-        "summary": "Reddit has published a holiday goals guide aimed at helping advertisers plan and execute more effective seasonal campaigns on the platform. The resource functions as a checklist, walking marketers through how to define clear campaign objectives before launching holiday promotions, rather than jumping straight into ad creation without a strategic focus. It also includes insight into what makes holiday promotions perform well on Reddit specifically, likely drawing on platform data and community behavior patterns that differ from other social networks. For marketing teams juggling multiple channels during the busiest advertising season of the year, this type of structured guidance can help prioritize budget and creative decisions, especially as Reddit continues positioning itself as a serious ad platform alongside more established players like Meta and Google. The timing suggests Reddit is trying to capture more holiday ad spend by making its platform easier to plan for, giving brands concrete starting points rather than generic seasonal advice. Marketers running or considering Reddit campaigns this quarter may find the framework useful for structuring their approach before Black Friday and year-end promotional pushes begin.",
-        "li_summary": "Reddit released a holiday advertising guide outlining campaign-focused strategies and checklist-style tips to help brands run more effective seasonal promotions on the platform."
-      },
-      {
-        "title": "Instagram chief shares Muse tips for social media managers",
-        "link": "https://www.socialmediatoday.com/news/instagram-chief-shares-muse-tips-for-social-media-managers/875426/",
-        "source": "Social Media Today - Latest News",
-        "published": "2026-11-22T22:13:38",
-        "summary": "Instagram chief Adam Mosseri discussed the platform's AI agent, Muse, in a conversation with creator Marina Mogilko, known online as Silicon Valley Girl, highlighting how the tool can support social media managers in their daily workflow. According to Mosseri, Muse's main value lies in two areas: helping users brainstorm content ideas when they're short on inspiration, and surfacing trending topics or formats that creators and brands could tap into before they become oversaturated. The exchange positions Muse as a practical assistant for people managing accounts professionally, rather than just a casual chatbot feature, suggesting Instagram wants the tool integrated into real content-planning routines. For marketing teams juggling multiple accounts or content calendars, Mosseri's comments signal that Instagram sees AI-driven ideation and trend-spotting as a core use case it wants to promote, potentially reducing the time spent on manual research and brainstorming sessions. While details on specific features or rollout timing weren't elaborated, the endorsement from Instagram's top executive adds visibility to Muse as a tool worth testing for teams looking to streamline content strategy.",
-        "li_summary": "Instagram head Adam Mosseri told creator Marina Mogilko (Silicon Valley Girl) that Muse, the platform's AI agent, can help social media managers with content ideation and spotting emerging trends."
-      },
-      {
-        "title": "YouTube adds co-view counts to CTV metrics",
-        "link": "https://www.socialmediatoday.com/news/youtube-adds-co-view-counts-to-ctv-metrics/875425/",
-        "source": "Social Media Today - Latest News",
-        "published": "2026-11-22T22:03:38",
-        "summary": "YouTube announced it is updating how it measures Connected TV viewership by incorporating co-viewing data into its official view counts, bringing its metrics in line with long-established television industry measurement standards. Previously, YouTube's view counts have generally reflected individual sessions or devices, but traditional TV measurement has always accounted for the fact that multiple people often watch content together on a single screen, such as a household watching a show as a group. By adopting this co-viewing standard, YouTube's CTV numbers will better reflect actual audience reach rather than just device-level engagement, giving advertisers and content creators a more comparable benchmark against traditional broadcast and cable TV metrics. Importantly, YouTube confirmed this isn't a one-time adjustment limited to CTV: the company plans to apply these updated, co-viewing-inclusive view counts consistently across all its viewing formats moving forward, not just connected television screens. This shift signals YouTube's continued push to position itself as a direct competitor to traditional TV in the eyes of advertisers and media buyers evaluating reach and engagement.",
-        "li_summary": "YouTube will now report Connected TV view counts using television industry co-viewing standards, meaning multiple people watching the same screen count as separate views, aligning its CTV metrics with traditional TV measurement going forward."
-      },
-      {
-        "title": "TikTok adds new AI transparency and parental controls",
-        "link": "https://www.socialmediatoday.com/news/tiktok-adds-new-ai-transparency-and-parental-controls/875424/",
-        "source": "Social Media Today - Latest News",
-        "published": "2026-11-22T21:45:48",
-        "summary": "At its third Safety and Innovation Summit, TikTok announced a batch of platform updates focused on AI transparency and teen safety. The company detailed new labeling systems designed to flag AI-generated or AI-edited content more clearly, giving viewers better context about how videos were made and helping creators disclose synthetic media use. Alongside this, TikTok expanded its Family Pairing suite, giving parents and guardians more granular controls over teen accounts, including options tied to content exposure, screen time, and messaging settings. The summit also addressed creator protections, with TikTok outlining measures meant to shield creators from misuse of their likeness or content through AI tools, reflecting growing industry pressure around deepfakes and synthetic media misuse. These changes build on TikTok's prior safety initiatives and come as regulators and advocacy groups continue scrutinizing how social platforms handle AI content disclosure and minor protections. The announcements signal TikTok's effort to stay ahead of both regulatory demands and public concern over AI's role in shaping what users see and trust on the platform.",
-        "li_summary": "TikTok unveiled new AI-content labeling tools and expanded Family Pairing parental controls at its third annual Safety and Innovation Summit, aiming to protect creators and teen users from misleading AI media."
       }
     ],
     "posted": true
