@@ -1,7 +1,49 @@
 [
   {
     "date": "2026-12-03",
-    "articles": []
+    "articles": [
+      {
+        "title": "Meta announces AI upgrades to Facebook Dating",
+        "link": "https://www.socialmediatoday.com/news/meta-announces-ai-upgrades-to-facebook-dating/876235/",
+        "source": "Social Media Today - Latest News",
+        "published": "2026-12-02T23:52:20",
+        "summary": "Meta has announced upgrades to Facebook Dating centered on improved AI matching capabilities and deeper integration with Instagram profiles. The core change allows the dating platform's recommendation system to pull additional context from a user's Instagram activity and profile information, rather than relying solely on data entered directly within Facebook Dating. By tapping into signals from Instagram, Meta's AI can build a more complete picture of a user's interests, lifestyle, and personality, which it will then use to surface more relevant potential matches. This move reflects a broader industry trend of dating apps leaning on AI to improve match quality and reduce the trial-and-error swiping experience that has frustrated many users. For Meta, linking Instagram data to Facebook Dating also strengthens cross-platform engagement, encouraging users to maintain active profiles across both apps. While specific details on rollout timing and exact AI methodology remain limited, the update signals Meta's continued investment in its dating product as it competes with established players like Tinder, Bumble, and Hinge for user attention and engagement.",
+        "li_summary": "Meta is upgrading Facebook Dating with new AI-driven matching technology and Instagram profile integration, giving the algorithm richer user context to suggest more compatible potential partners."
+      },
+      {
+        "title": "Instagram implements algorithm opt-out for US teens",
+        "link": "https://www.socialmediatoday.com/news/instagram-implements-algorithm-opt-out-for-us-teens/876234/",
+        "source": "Social Media Today - Latest News",
+        "published": "2026-12-02T23:33:37",
+        "summary": "Instagram has rolled out a feature allowing teenage users in the United States to turn off the platform's algorithmic content recommendation system, switching instead to a chronological or less personalized feed experience. This move represents the initial action Meta is taking to fulfill obligations from a settlement reached over allegations that its platforms, including Instagram and Facebook, contributed to mental health harms among adolescents through addictive, engagement-driven design choices. Regulators and plaintiffs have long argued that algorithm-driven feeds can expose teens to harmful content loops, fuel compulsive usage patterns, and worsen issues like anxiety, body image concerns, and sleep disruption. By giving teen users direct control over whether algorithmic personalization shapes what they see, Meta is signaling a shift toward more transparent and adjustable content curation for its youngest audience. This opt-out capability is expected to be followed by additional safety and transparency measures as Meta continues implementing the broader terms of its settlement agreement, which stems from mounting legal and regulatory pressure over youth safety on social media platforms nationwide.",
+        "li_summary": "Instagram now lets US teenagers opt out of its personalized recommendation algorithm, marking the first concrete step Meta has taken under its legal settlement addressing social media's harms to young users."
+      },
+      {
+        "title": "Snapchat expands AI-powered bot assistance to all advertisers",
+        "link": "https://www.socialmediatoday.com/news/snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876233/",
+        "source": "Social Media Today - Latest News",
+        "published": "2026-12-02T23:06:06",
+        "summary": "Snapchat has expanded access to its AI-powered chatbot tool to all advertisers using Snapchat Ads Manager, moving beyond a limited rollout to make the feature universally available. The assistant is built directly into Ads Manager and is designed to walk advertisers through campaign set-up, answering questions and offering real-time guidance as they build out their ad campaigns. Beyond simple Q&A support, the tool aims to streamline the broader ad creation workflow, helping marketers move faster from concept to launch without needing to consult separate help documentation or support channels. By embedding AI assistance directly into the platform, Snapchat is following a broader industry trend of major ad platforms integrating generative AI tools to reduce friction for advertisers, particularly smaller or less experienced teams who may lack dedicated support resources. The wider rollout signals Snapchat's push to make its advertising tools more self-service and accessible, potentially lowering the barrier to entry for brands running campaigns on the platform and increasing overall ad spend efficiency.",
+        "li_summary": "Snapchat rolled out its AI-powered advertising assistant to all advertisers within Ads Manager, offering automated guidance on campaign setup and streamlining the ad creation process platform-wide."
+      },
+      {
+        "title": "Facebook expands AI disclosures",
+        "link": "https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/",
+        "source": "Social Media Today - Latest News",
+        "published": "2026-12-02T22:58:11",
+        "summary": "Facebook announced a policy update aimed at curbing the spread of artificial intelligence-generated content that isn't properly disclosed by its creators. Under the revised rules, posts that use AI-generated images, video, or audio without the required labeling will see their reach limited across the platform, reducing how many users encounter them in feeds. The move expands on Meta's existing AI labeling framework, which already asks creators to tag synthetic or AI-assisted media so audiences can distinguish it from authentic content. By tying visibility directly to compliance, Facebook is increasing pressure on creators, advertisers, and publishers to self-disclose AI usage rather than risk reduced distribution. The change reflects growing concern across social platforms about misleading AI content blending into feeds unchecked, especially as generative tools become more accessible and realistic. For marketers and brands using AI in content production, this signals a need to build labeling into workflows now, since unlabeled AI posts could quietly lose reach even without being removed outright.",
+        "li_summary": "Facebook is updating its content policies to reduce the distribution and reach of AI-generated posts that creators fail to properly label as artificial intelligence content."
+      },
+      {
+        "title": "Instagram expands enforcement of AI content labeling",
+        "link": "https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/",
+        "source": "Social Media Today - Latest News",
+        "published": "2026-12-02T19:20:25",
+        "summary": "Instagram announced it is expanding enforcement around AI content labeling, requiring creators to take greater responsibility for flagging images and videos made or altered with artificial intelligence before posting them to the app. Rather than depending entirely on its own automated detection systems to catch synthetic or manipulated media, the platform is now placing more of that obligation directly on the people uploading the content, signaling a shift toward creator accountability in transparency efforts. This move comes as AI-generated imagery and video have become increasingly difficult to distinguish from authentic content, raising concerns among users, advertisers, and regulators about misinformation and manipulated media circulating unchecked on social platforms. For marketers and creators, this means closer attention will be needed when posting AI-assisted visuals, since failing to disclose that content could result in enforcement action from Instagram. The change reflects broader industry pressure on social platforms to build clearer, more consistent systems for identifying synthetic media, as AI tools become more widely used in everyday content creation across advertising, influencer marketing, and personal posts alike.",
+        "li_summary": "Instagram is increasing pressure on creators to self-label AI-generated images and videos, shifting more responsibility for disclosure onto users rather than relying solely on automated detection."
+      }
+    ],
+    "posted": true
   },
   {
     "date": "2026-12-02",
