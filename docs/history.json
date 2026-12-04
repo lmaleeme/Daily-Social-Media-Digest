@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-04",
+    "articles": [
+      {
+        "title": "Sociable: Snapchat expands AI-powered bot assistance to all advertisers",
+        "link": "https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/",
+        "source": "Marketing Dive - Latest News",
+        "published": "2026-12-03T16:27:00",
+        "summary": "Snapchat has expanded access to its AI-powered advertising assistant tool within Snapchat Ads Manager, making it available to all advertisers on the platform rather than a limited test group. The bot is designed to walk advertisers through campaign set-up, offering real-time guidance as users build out their ad campaigns. Its core function is to streamline the ad creation process, reducing the manual work and platform knowledge previously required to launch effective campaigns on Snapchat. By embedding conversational AI directly into Ads Manager, Snapchat aims to lower the barrier to entry for smaller or less experienced advertisers while also speeding up workflows for larger marketing teams. The move reflects a broader industry trend of social platforms integrating generative AI tools into their advertising infrastructure to compete for ad dollars, following similar efforts from Meta and other major ad platforms. For marketers, this means faster campaign builds and potentially easier optimization without needing deep platform-specific expertise before launching paid Snapchat campaigns.",
+        "li_summary": "Snapchat rolled out its AI-powered ad assistant bot to all advertisers in Ads Manager, offering automated guidance on campaign setup and streamlining the ad creation process platform-wide."
+      },
+      {
+        "title": "Reese\u2019s reimagines Christmas traditions with Peanut Butter Tree farm",
+        "link": "https://www.marketingdive.com/news/reeses-reimagines-christmas-traditions-with-peanut-butter-tree-farm/876208/",
+        "source": "Marketing Dive - Latest News",
+        "published": "2026-12-03T14:00:00",
+        "summary": "Hershey's Reese's brand has rolled out a multi-platform holiday marketing campaign centered on a fictional \"Peanut Butter Tree farm\" concept, reimagining the classic act of choosing and cutting down a Christmas tree by replacing it with Reese's signature peanut butter-and-chocolate treats shaped like trees. The campaign unfolds through episodic social media content, likely serialized across platforms to build ongoing engagement rather than a single standalone ad, paired with partnerships featuring social media creators who help extend the storyline and reach younger, digitally native audiences. Beyond digital content, Reese's is backing the campaign with experiential activations, meaning real-world or interactive brand experiences designed to let consumers physically engage with the \"farm\" concept rather than just view it online. The strategy reflects a broader trend among confectionery and CPG brands to turn seasonal products into shareable, story-driven experiences instead of traditional single-format advertising, aiming to position Reese's Trees as a playful new holiday ritual while keeping the brand visible throughout the competitive Christmas shopping and gifting season.",
+        "li_summary": "Hershey-owned Reese's launched a holiday campaign built around a fictional \"Peanut Butter Tree farm,\" using episodic social media content, creator partnerships and in-person experiential activations to promote its seasonal Reese's Trees candy as a new Christmas tradition."
+      }
+    ],
+    "posted": true
+  },
+  {
     "date": "2026-12-03",
     "articles": [
       {
@@ -132,19 +154,5 @@
   {
     "date": "2026-11-27",
     "articles": []
-  },
-  {
-    "date": "2026-11-26",
-    "articles": [
-      {
-        "title": "Brands turn to handmade craft, handfuls of creators for holiday season",
-        "link": "https://www.marketingdive.com/news/brands-turn-to-handmade-craft-handfuls-of-creators-for-holiday-season/875335/",
-        "source": "Marketing Dive - Latest News",
-        "published": "2026-11-25T13:00:00",
-        "summary": "Major brands including Coca-Cola, Walmart and Levi's are shifting their holiday marketing strategies away from AI-generated advertising and toward authentic, handmade craft and collaborations with a select group of creators. This pivot comes as consumers increasingly express fatigue and skepticism toward content produced with artificial intelligence, prompting these companies to prioritize tangible, human-made elements in their campaigns. Rather than relying on AI tools to generate holiday visuals or messaging at scale, these marketers are investing in genuine craftsmanship and more intimate creator partnerships to build trust and emotional connection with shoppers during the critical holiday shopping period. The move reflects a broader industry recognition that audiences are growing wary of synthetic or algorithmically produced content, especially during a season when authenticity and nostalgia typically drive purchasing decisions. By emphasizing real, handcrafted production values and working with fewer but more carefully chosen creators, these brands aim to differentiate themselves in a crowded holiday advertising landscape and signal a commitment to quality and sincerity that resonates with increasingly discerning consumers.",
-        "li_summary": "Coca-Cola, Walmart and Levi's are ditching AI-generated ads this holiday season, instead investing in handmade craftsmanship and smaller creator partnerships as consumer fatigue with artificial intelligence content grows."
-      }
-    ],
-    "posted": true
   }
 ]
