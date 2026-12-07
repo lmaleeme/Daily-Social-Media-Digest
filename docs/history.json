@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-07",
+    "articles": [
+      {
+        "title": "Advertisers undervalued creator media by $50B in 2026: Comscore",
+        "link": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
+        "source": "Marketing Dive - Latest News",
+        "published": "2026-12-07T14:30:00",
+        "summary": "Measurement firm Comscore has released an analysis projecting that advertisers will collectively undervalue creator-driven media by roughly $50 billion in 2026, pointing to a persistent gap between where ad dollars flow and where consumer attention actually lives. The report argues that creator content consistently delivers stronger results than conventional advertising formats across three key metrics: audience loyalty, sustained attention, and overall exposure to brand messaging. Comscore's findings suggest that marketers relying on legacy media buying models are systematically underestimating the reach and engagement creators generate compared to traditional channels like TV or display ads. The analysis positions this as a measurement and valuation problem as much as a strategy one, implying that current ad spend frameworks haven't caught up to how audiences actually consume and trust content from individual creators versus branded or network-produced media. For marketing teams, the takeaway is that budget allocation decisions based on outdated attention metrics could mean missing out on more cost-effective, higher-engagement inventory within the creator economy heading into 2026 planning cycles.",
+        "li_summary": "Comscore's new analysis finds advertisers will undervalue creator media by $50 billion in 2026, as creator content outperforms traditional advertising on audience loyalty, attention capture, and brand exposure."
+      },
+      {
+        "title": "Influencers are changing holiday marketing: What advertisers need to know",
+        "link": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
+        "source": "Marketing Dive - Latest News",
+        "published": "2026-12-04T14:18:21",
+        "summary": "Unilever has dramatically expanded its influencer marketing operation, growing its roster of global creator partners from 20,000 to 500,000 over a two-year span. This surge reflects a broader shift among major advertisers who are increasingly prioritizing influencer-driven campaigns, particularly as holiday shopping season approaches and brands compete for consumer attention across social platforms. Rather than relying on a small group of high-profile creators, Unilever's strategy points toward a model built on scale and diversity of voices, tapping into niche audiences and micro-influencers to extend reach across categories and markets. For marketing professionals, this signals that holiday campaign planning now requires infrastructure capable of managing relationships with vastly larger creator pools, more sophisticated vetting and compliance processes, and measurement systems that can track performance across thousands of simultaneous partnerships. The scale of Unilever's shift suggests influencer marketing is moving from a supplementary tactic to a core pillar of seasonal advertising strategy, reshaping budget allocation and campaign structure for brands aiming to compete during the critical holiday retail period.",
+        "li_summary": "Unilever scaled its global influencer network twenty-five-fold in two years, from 20,000 to 500,000 creators, signaling how brands are leaning harder on influencer marketing ahead of the holiday shopping season."
+      },
+      {
+        "title": "YouTube tests Watch With expansion",
+        "link": "https://www.socialmediatoday.com/news/youtube-tests-watch-with-expansion/876517/",
+        "source": "Social Media Today - Latest News",
+        "published": "2026-12-06T21:27:35",
+        "summary": "YouTube is piloting an expansion of its \"Watch With\" feature, allowing users to activate their mobile device cameras to broadcast live reactions while watching videos alongside others. The test introduces a more social, synchronized viewing experience, letting viewers see each other's real-time facial expressions and responses as content plays, similar to reaction-sharing features seen on other social platforms. By integrating camera-based reactions directly into the watch experience, YouTube appears to be aiming to boost engagement and make shared viewing feel more interactive, particularly for live streams, premieres, or group watch sessions. The move signals YouTube's continued push to compete with platforms that emphasize real-time social interaction around video content, such as Twitch and TikTok Live. Details on which users have access to the test, how widely it's being rolled out, or when a broader release might happen have not been disclosed, suggesting this remains an early-stage experiment rather than a confirmed feature update for all users.",
+        "li_summary": "YouTube is testing an expanded \"Watch With\" feature that lets mobile users broadcast live camera reactions while watching videos, adding a real-time social viewing layer to the platform."
+      },
+      {
+        "title": "LinkedIn teases new posting features",
+        "link": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/",
+        "source": "Social Media Today - Latest News",
+        "published": "2026-12-06T21:25:12",
+        "summary": "LinkedIn has announced a set of upcoming features aimed at making the platform more attractive to content creators and regular posters. The update includes text formatting controls, giving users more flexibility in how their posts appear visually, a post preview function that lets creators see exactly how their content will look before it goes live, and expanded insights that offer deeper analytics on post performance. These additions signal LinkedIn's continued push to compete with other social platforms for creator attention by closing feature gaps that have long existed between it and networks like X, Instagram, and Threads. For marketers and brands already using LinkedIn to build thought leadership or company presence, these tools could mean more control over presentation and better data to refine content strategy. While specific rollout dates and full feature details haven't been confirmed, the move reflects LinkedIn's broader strategy of investing in creator-friendly functionality to keep users engaged and posting more frequently on the platform.",
+        "li_summary": "LinkedIn is rolling out new creator-focused posting tools, including text formatting options, post preview capability before publishing, and expanded analytics insights to boost content creation on the platform."
+      },
+      {
+        "title": "TikTok looks back on top trends of 2026",
+        "link": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/",
+        "source": "Social Media Today - Latest News",
+        "published": "2026-12-06T21:18:37",
+        "summary": "TikTok released its look back at the top trends and standout moments that defined the platform in 2026, spotlighting a mix of space exploration, sports, music, and cultural tribute content that resonated with users throughout the year. Among the highlights, videos capturing NASA's Artemis II shuttle mission drew significant attention, reflecting growing public interest in space travel content on the platform. Figure skater Alysa Liu's performances also featured prominently, showcasing how athletic achievements continue to find viral traction on TikTok. Pop star Ariana Grande's presence on the platform was another major highlight, underscoring music and celebrity content's ongoing dominance in shaping TikTok culture. Additionally, a tribute to country music icon Dolly Parton, marked by the Empire State Building's special lighting display, captured widespread engagement, demonstrating how TikTok amplifies real-world cultural moments and turns them into shareable digital events. Together, these highlights illustrate the platform's role in blending entertainment, sports, and major cultural milestones into the social media conversation throughout 2026.",
+        "li_summary": "TikTok's 2026 year-in-review highlights include Artemis II shuttle footage, figure skater Alysa Liu's performances, Ariana Grande content, and an Empire State Building light tribute honoring Dolly Parton."
+      },
+      {
+        "title": "YouTube demonetizes AI-generated music",
+        "link": "https://www.socialmediatoday.com/news/youtube-demonetizes-ai-generated-music/876513/",
+        "source": "Social Media Today - Latest News",
+        "published": "2026-12-06T21:15:42",
+        "summary": "YouTube has announced a shift in how it handles music created through artificial intelligence, moving to demonetize AI-generated tracks on its platform. The company says the goal is to prioritize authentic, human-made music and strengthen trust between artists and audiences, rather than letting algorithmically produced songs compete for ad revenue alongside work from real musicians. Alongside this policy change, YouTube is expanding its likeness-detection tools, technology designed to identify when a creator's voice, face, or performance style has been replicated or mimicked without authorization. These tools are meant to give artists and rights holders more control over how their identity and creative output are used across uploaded content. The move reflects growing industry pressure on platforms to address AI's impact on the music business, as synthetic vocals and AI-composed tracks have become increasingly common and harder to distinguish from genuine human performances, raising concerns about compensation, consent, and the long-term value of original artistic work online.",
+        "li_summary": "YouTube is cutting off monetization for AI-generated music tracks while rolling out expanded likeness-detection technology, aiming to steer listeners toward songs created by human artists rather than synthetic imitations."
+      }
+    ],
+    "posted": true
+  },
+  {
     "date": "2026-12-04",
     "articles": [
       {
@@ -150,9 +204,5 @@
       }
     ],
     "posted": true
-  },
-  {
-    "date": "2026-11-27",
-    "articles": []
   }
 ]
